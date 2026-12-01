@@ -73,7 +73,7 @@ jobs:
     - name: Setup Node
       uses: actions/setup-node@v2
       with:
-        node-version: '20.18'
+        node-version: '22'
     - name: Install dependencies
       run: npm install -g @vscode/vsce ovsx && npm ci
       working-directory: vscode/qodana
