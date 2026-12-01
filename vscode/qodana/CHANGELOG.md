@@ -6,6 +6,23 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [1.1.8] - 2026-12-01
+
+### Added
+
+- QD-15967: Detect Lua and Dart projects and target them to Qodana Poly.
+
+### Changed
+
+- QD-17378: Update Qodana CLI to 2026.3.2.
+- Bump libraries.
+
+### Fixed
+
+- QD-16854: Use the release Qodana Poly image instead of the EAP one.
+- QD-15189: Replace deprecated vsce with @vscode/vsce in CI.
+
+
 ## [1.1.7] - 2026-06-25
 
 ### Changed

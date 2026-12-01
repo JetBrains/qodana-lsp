@@ -209,7 +209,7 @@ describe('Regression Test Suite', () => {
             },
             extension: {
                 packageJSON: {
-                    version: '1.1.7',
+                    version: '1.1.8',
                 },
             },
         } as any as vscode.ExtensionContext;
