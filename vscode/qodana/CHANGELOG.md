@@ -6,6 +6,13 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [1.1.10] - 2026-12-17
+
+### Changed
+
+- QD-16607: Update Qodana CLI to 2026.3.4.
+
+
 ## [1.1.9] - 2026-12-11
 
 ### Changed
